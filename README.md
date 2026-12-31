@@ -21,7 +21,7 @@ conducted during Cyber Netics Club meetings such as:
 
 ## How to Use This Repository
 
-1. Select a lab category.
+1. Select a lab.
 2. Open the lab instructions.
 3. Follow the exercises.
 4. Practice and explore independently.
