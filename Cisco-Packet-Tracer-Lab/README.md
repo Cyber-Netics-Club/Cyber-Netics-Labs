@@ -17,7 +17,7 @@ This lab introduces students to network simulation and configuration using Cisco
 
 ## Instructions
 
-1. Download the Student Handout.
+1. Download the Student Handout. (PDF version available as well)
 2. Follow the instructions and complete the exercises.
 3. Use Cisco Packet Tracer to build and configure the network.
 4. Review your work when finished.
